@@ -18,5 +18,5 @@
 
 ## 白皮书
 
-1. [比原链技术白皮书-中文版](https://github.com/Bytom/wiki/blob/master/en-US/Bytom-Technical-White-Paper-EN.pdf)
-2. [比原链技术白皮书-英文版](https://github.com/Bytom/wiki/blob/master/zh-CN/Bytom-Technical-White-Paper-ZH.pdf)
+1. [比原链技术白皮书-英文版](https://github.com/Bytom/wiki/blob/master/en-US/Bytom-Technical-White-Paper-EN.pdf)
+2. [比原链技术白皮书-中文版](https://github.com/Bytom/wiki/blob/master/zh-CN/Bytom-Technical-White-Paper-ZH.pdf)
